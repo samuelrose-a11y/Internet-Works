@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How the Internet Works — Networks: LAN, MAN, WAN</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#2dd4bf;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0;background:linear-gradient(180deg,#071028 0%, #081226 60%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1000px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:68px;height:68px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#042f2a}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin-top:6px}
+    nav{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+    a.btn{background:var(--glass);padding:8px 12px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:0.9rem}
+    main{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    section h2{margin-top:0}
+    ul.simple{padding-left:18px}
+    .network-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .net-type{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
+    .net-type h3{margin:0 0 8px 0;font-size:1rem}
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    td,th{padding:8px;border-bottom:1px dashed rgba(255,255,255,0.03);text-align:left}
+    .diagram{display:flex;align-items:center;justify-content:center;padding:12px}
+    svg{max-width:100%;height:auto}
+    footer{margin-top:18px;color:var(--muted);font-size:0.9rem}
+    @media (max-width:900px){main{grid-template-columns:1fr} .network-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">NET</div>
+      <div>
+        <h1>How the Internet Works</h1>
+        <p class="lead">A clear, simple webpage explaining how the Internet connects computers and the three main network types: LAN, MAN, and WAN.</p>
+      </div>
+    </header>
+
+    <nav>
+      <a class="btn" href="#how">How it works</a>
+      <a class="btn" href="#types">Network types</a>
+      <a class="btn" href="#compare">Compare</a>
+    </nav>
+
+    <main>
+      <div>
+        <section id="how" class="card">
+          <h2>How the Internet works — the short version</h2>
+          <p>The Internet is a global network of computers and devices that communicate using shared rules called protocols. Data travels in small packages called packets; routers and switches read packet addresses and forward them across cables, fiber, and wireless links until they reach the destination.</p>
+
+          <ul class="simple">
+            <li><strong>Devices</strong> (computers, phones, servers) connect to a local network.</li>
+            <li><strong>Routers</strong> send packets between networks to find the best path.</li>
+            <li><strong>Protocols</strong> like TCP/IP ensure packets arrive reliably and in order.</li>
+          </ul>
+        </section>
+
+        <section id="types" class="card" style="margin-top:16px">
+          <h2>The three main types of networks</h2>
+          <p>Networks are grouped by size and purpose. The three main types you'll hear about are:</p>
+
+          <div class="network-grid">
+            <div class="net-type">
+              <h3>LAN — Local Area Network</h3>
+              <p>LANs connect devices within a small area such as a home, office, or school. They are fast (high bandwidth) and usually managed locally by switches and Wi‑Fi access points.</p>
+            </div>
+
+            <div class="net-type">
+              <h3>MAN — Metropolitan Area Network</h3>
+              <p>MANs cover a city or campus and link multiple LANs together, often using fiber or dedicated circuits. They are bigger than LANs but smaller than WANs and are commonly used by universities and municipalities.</p>
+            </div>
+
+            <div class="net-type">
+              <h3>WAN — Wide Area Network</h3>
+              <p>WANs span regions, countries, or even the entire globe, connecting many LANs and MANs together. The Internet itself is the largest example of a WAN, relying on ISPs, undersea cables, and backbone routers.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="compare" class="card" style="margin-top:16px">
+          <h2>Quick comparison</h2>
+          <table>
+            <thead>
+              <tr><th>Feature</th><th>LAN</th><th>MAN</th><th>WAN</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Typical size</td><td>Single building / home</td><td>City / campus</td><td>Multiple cities / global</td></tr>
+              <tr><td>Speed</td><td>Very high</td><td>High</td><td>Varies (often lower)</td></tr>
+              <tr><td>Ownership</td><td>Private</td><td>Private / municipal</td><td>ISPs & carriers</td></tr>
+              <tr><td>Example</td><td>Home Wi‑Fi, Office network</td><td>City fiber network, University network</td><td>Internet, Corporate multi‑site WAN</td></tr>
+            </tbody>
+          </table>
+
+          <h3 style="margin-top:12px">Want it shorter?</h3>
+          <p class="lead" style="margin:0">LAN = small & local. MAN = city or campus. WAN = wide, long‑distance (the Internet).</p>
+        </section>
+      </div>
+
+      <aside class="card">
+        <h2>Fast facts</h2>
+        <ul>
+          <li>Packets contain source, destination, and payload.</li>
+          <li>IP addresses identify devices on the network.</li>
+          <li>DNS turns names like example.com into IP addresses.</li>
+          <li>Routers forward between networks; switches connect devices within a LAN.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer>
+      <p>Created with ❤️ — simple teaching site about how the Internet works and the three network types: LAN, MAN, WAN.</p>
+    </footer>
+  </div>
+</body>
+</html>
